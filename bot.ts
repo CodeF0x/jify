@@ -7,8 +7,6 @@ import credentials from './credentials.json' with { type: 'json' };
 const bot: Bot = new Bot(credentials.telegram);
 const gifSearch: GiphyFetch = new GiphyFetch(credentials.giphy);
 
-bot.on('message', ctx => ctx.reply('Tag me in any chat to search for GIFs! Write "@jifybot <search term>".'));
-
 bot.on('inline_query', async ctx => {
     const query: string = ctx.inlineQuery.query;
 

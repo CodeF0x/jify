@@ -25,4 +25,4 @@ Create a file `credentials.json` with both your Telegram bot token and giphy API
 
 Then, run `npm start`.
 
-Use it like you used "@gif" in the past, just with "@jifybot" instead.
+Use it like you used "@gif" in the past, just with "@youtbotname" instead.
