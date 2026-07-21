@@ -5,14 +5,19 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 ## Running the bot
 
 ```bash
-node bot.js
+npm start        # runs bot.ts directly via tsx
+npm run typecheck  # type-check without running
 ```
 
-No build step — this is a plain ESM Node.js project (`"type": "module"`).
+No separate compile step — `tsx` runs TypeScript directly.
+
+## Code
+
+Use TypeScript and never infer types. Always write out everything in its entirety, e.g. `const myString: string = 'Hi!;`.
 
 ## Architecture
 
-The entire bot lives in a single file: `bot.js`.
+The entire bot lives in a single file: `bot.ts`.
 
 - **[grammy](https://grammy.dev/)** handles the Telegram Bot API. The bot is initialized with `new Bot(token)` and driven by `bot.start()`.
 - **[@giphy/js-fetch-api](https://github.com/Giphy/giphy-js)** (`GiphyFetch`) is used to search GIFs via the Giphy API.

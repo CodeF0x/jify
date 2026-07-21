@@ -10,6 +10,10 @@ Clone the repository onto your server / environment:
 
 `git clone https://github.com/CodeF0x/jify`
 
+Install dependencies: 
+
+`npm install`
+
 Create a file `credentials.json` with both your Telegram bot token and giphy API token in the project's root:
 
 ```json
@@ -19,6 +23,6 @@ Create a file `credentials.json` with both your Telegram bot token and giphy API
 }
 ```
 
-Then, run `node bot.js`.
+Then, run `npm start`.
 
 Use it like you used "@gif" in the past, just with "@jifybot" instead.
