@@ -1,0 +1,18 @@
+{
+  "name": "giphy-bot",
+  "version": "1.0.0",
+  "description": "",
+  "license": "ISC",
+  "author": "",
+  "type": "module",
+  "main": "bot.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "@giphy/js-fetch-api": "^5.8.0",
+    "grammy": "^1.45.1",
+    "undici": "^7.28.0",
+    "uuid": "^14.0.1"
+  }
+}
