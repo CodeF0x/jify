@@ -20,11 +20,11 @@ bot.on('inline_query', async ctx => {
         type: 'mpeg4_gif',
         id: uuidv4(),
         title: gif.title,
-        mpeg4_url: gif.images.original_mp4.mp4,
-        mpeg4_width: gif.images.original_mp4.width,
-        mpeg4_height: gif.images.original_mp4.height,
-        thumbnail_url: gif.images.fixed_height_still.url,
-        thumbnail_mime_type: 'image/gif',
+        mpeg4_url: gif.images.fixed_height.mp4,
+        mpeg4_width: gif.images.fixed_height.width,
+        mpeg4_height: gif.images.fixed_height.height,
+        thumbnail_url: gif.images.fixed_height.mp4,
+        thumbnail_mime_type: 'video/mp4',
     }));
 
     await ctx.answerInlineQuery(results, { cache_time: 0 });
