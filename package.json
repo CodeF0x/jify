@@ -13,7 +13,7 @@
   "dependencies": {
     "@giphy/js-fetch-api": "^5.8.0",
     "grammy": "^1.45.1",
-    "undici": "^7.28.0",
+    "undici": "^7.30.1",
     "uuid": "^14.0.1"
   },
   "devDependencies": {
